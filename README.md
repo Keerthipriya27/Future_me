@@ -91,19 +91,6 @@ A final reflection on the journey so far.
 
 ---
 
-## BTS THROUGHOUT THE EXPERIENCE
-
-One of the most personal parts of this project is the integration of BTS.
-
-RM, Jin, SUGA, j-hope, Jimin, V and Jungkook aren't simply placed inside a single motivation section.
-
-Their visuals appear throughout different stages of the experience.
-
-Because inspiration shouldn't live in one corner of a website.
-
-It should show up when you need it.
-
----
 
 ## WHAT MAKES IT DIFFERENT?
 
