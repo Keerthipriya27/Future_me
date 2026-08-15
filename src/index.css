@@ -1,0 +1,291 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Caveat:wght@600;700&family=Space+Grotesk:wght@600;700;800&display=swap');
+
+:root {
+  --bg-main: #FFF9ED;
+  --bg-subtle: #F3E8D0;
+  --dark-choc: #24150F;
+  --choc: #3A2117;
+  --coffee: #4A2C20;
+  --leather: #654532;
+  --aged-paper: #C8B294;
+  --cream: #F3E8D0;
+  --warm-white: #FFF9ED;
+  --gold: #B8955A;
+  --text-dark: #211711;
+  --text-light: #FFF9ED;
+  --text-muted: #7A6658;
+  --border-gold: #B8955A;
+  --border-subtle: rgba(200, 178, 148, 0.4);
+  
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  --font-handwriting: 'Caveat', cursive;
+  --font-display: 'Space Grotesk', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  background-color: var(--bg-main) !important;
+  color: var(--text-dark);
+  font-family: var(--font-body);
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+  min-height: 100% !important;
+  height: auto !important;
+  position: relative !important;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+#root {
+  min-height: 100vh;
+  position: relative;
+  overflow: visible !important;
+}
+
+/* Custom Scrollbar in Dark Chocolate & Gold */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--dark-choc);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--gold);
+  border: 2px solid var(--dark-choc);
+  border-radius: 4px;
+}
+
+/* Typography Classes */
+.font-serif {
+  font-family: var(--font-serif);
+  letter-spacing: -0.02em;
+}
+
+.font-handwriting {
+  font-family: var(--font-handwriting);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* OPEN EDITORIAL CANVAS BLOCKS (NO HEAVY BOX FRAMES / NO BORDERS) */
+.scrapbook-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border-subtle) !important;
+  box-shadow: 0 20px 50px rgba(36, 21, 15, 0.05) !important;
+  border-radius: 24px;
+  padding: 40px;
+  position: relative;
+  transition: all 0.3s ease;
+  pointer-events: auto !important;
+  z-index: 10;
+}
+
+.scrapbook-card:hover {
+  background: rgba(255, 255, 255, 0.98);
+  box-shadow: 0 30px 70px rgba(36, 21, 15, 0.08) !important;
+  border-color: var(--gold) !important;
+}
+
+/* Dark Variant */
+.scrapbook-card-dark {
+  background: rgba(36, 21, 15, 0.92);
+  color: var(--warm-white);
+  border: 1px solid var(--gold) !important;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2) !important;
+  border-radius: 24px;
+  pointer-events: auto !important;
+  z-index: 10;
+}
+
+/* Open Editorial Photo Floating Frame */
+.photo-polaroid-frame {
+  background: #FFFFFF;
+  border: 1px solid var(--border-subtle);
+  box-shadow: 0 16px 40px rgba(36, 21, 15, 0.08);
+  padding: 12px 12px 24px 12px;
+  border-radius: 18px;
+  position: relative;
+  transition: all 0.3s ease;
+  text-align: center;
+  pointer-events: auto !important;
+  z-index: 10;
+}
+
+.photo-polaroid-frame:hover {
+  box-shadow: 0 24px 50px rgba(36, 21, 15, 0.12);
+  border-color: var(--gold);
+}
+
+/* Hide Tape Strips completely */
+.tape-strip,
+.tape-strip-right {
+  display: none !important;
+}
+
+/* Vintage Buttons — 100% Clickable Guarantee */
+button, input, select, textarea, .btn-brutal {
+  pointer-events: auto !important;
+  position: relative;
+  z-index: 30 !important;
+}
+
+.btn-brutal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: var(--gold);
+  color: var(--dark-choc);
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 1.05rem;
+  padding: 14px 32px;
+  border: 1px solid var(--gold);
+  border-radius: 30px;
+  box-shadow: 0 10px 25px rgba(184, 149, 90, 0.3);
+  cursor: pointer !important;
+  text-decoration: none;
+  transition: all 0.25s ease;
+  user-select: none;
+}
+
+.btn-brutal:hover {
+  background: var(--dark-choc);
+  color: var(--warm-white);
+  border-color: var(--dark-choc);
+  box-shadow: 0 15px 35px rgba(36, 21, 15, 0.25);
+  transform: translateY(-2px);
+}
+
+.btn-brutal-secondary {
+  background: var(--cream);
+  color: var(--dark-choc);
+  border-color: var(--border-subtle);
+  box-shadow: 0 10px 25px rgba(36, 21, 15, 0.05);
+}
+
+.btn-brutal-secondary:hover {
+  background: var(--aged-paper);
+}
+
+/* Vintage Stickers */
+.sticker {
+  display: inline-block;
+  background: var(--cream);
+  color: var(--dark-choc);
+  font-family: var(--font-body);
+  font-weight: 800;
+  font-size: 0.75rem;
+  padding: 6px 16px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(36, 21, 15, 0.04);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+
+.sticker-gold {
+  background: var(--gold);
+  color: var(--dark-choc);
+  border-color: var(--gold);
+}
+
+.sticker-dark {
+  background: var(--dark-choc);
+  color: var(--warm-white);
+  border-color: var(--gold);
+}
+
+.sticker-aged {
+  background: var(--aged-paper);
+  color: var(--dark-choc);
+}
+
+/* Stamp Grid */
+.stamp-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 12px;
+}
+
+@media (max-width: 640px) {
+  .stamp-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+.stamp-item {
+  aspect-ratio: 1;
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.85rem;
+  background: var(--cream);
+  position: relative;
+  transition: all 0.2s ease;
+  pointer-events: auto !important;
+  cursor: pointer;
+}
+
+.stamp-item.active {
+  background: var(--gold);
+  box-shadow: 0 6px 16px rgba(184, 149, 90, 0.3);
+  border-color: var(--gold);
+}
+
+.stamp-item.active::after {
+  content: '✦';
+  font-size: 0.9rem;
+  color: var(--dark-choc);
+  position: absolute;
+}
+
+/* Ticker Animation */
+@keyframes scrollTicker {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.ticker-track {
+  display: flex;
+  width: max-content;
+  animation: scrollTicker 25s linear infinite;
+}
+
+.ticker-track:hover {
+  animation-play-state: paused;
+}
+
+/* Modal Overlay backdrop */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(36, 21, 15, 0.75);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  padding: 16px;
+  pointer-events: auto !important;
+}
+
+/* 3D Scroll Section Entrance Animation Utility */
+.section-3d-scroll-stage {
+  perspective: 1200px;
+  transform-style: preserve-3d;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.6s ease;
+}
